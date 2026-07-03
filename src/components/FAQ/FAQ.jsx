@@ -70,6 +70,7 @@ export default function FAQ() {
     ];
 
     
+    // here null mean closed all the FAQ items, and if user click on any item then it will open that item and close the other items.
     const handleToggle = (index) => {
         setOpenIndex(openIndex === index ? null : index);
     };

@@ -62,14 +62,6 @@ function Testimonial() {
 
             <div className={styles.testimonialGrid}>
                 {testimonialsData.map((item) => (
-                    // <TestimonialCard
-                    //     key={item.id}
-                    //     initials={item.initials}
-                    //     name={item.name}
-                    //     role={item.role}
-                    //     text={item.text}
-                    //     avatarBg={item.avatarBg}
-                    // />
                     <TestimonialCard key={item.id} {...item} />
                 ))}
             </div>

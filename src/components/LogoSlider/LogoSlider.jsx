@@ -11,13 +11,13 @@ export const LogoSlider = () => {
       <div className={styles.logoTrack}>
         {/* First set of names */}
         {trusted.map((name, index) => (
-          <span key={`original-${index}`} className={styles.companyName}>
+          <span key={index} className={styles.companyName}>
             {name}
           </span>
         ))}
         {/* Duplicated set of names for the seamless loop */}
         {trusted.map((name, index) => (
-          <span key={`duplicate-${index}`} className={styles.companyName}>
+          <span key={index} className={styles.companyName}>
             {name}
           </span>
         ))}

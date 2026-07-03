@@ -4,6 +4,7 @@ import LockIcon from '../Common/LockIcon';
 import ShieldIcon from '../Common/ShieldIcon';
 import BoltIcon from '../Common/BoltIcon';
 
+
 export default function Hero() {
     // Array of stats data to map through dynamically
     const statsData = [
