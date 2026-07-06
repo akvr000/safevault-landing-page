@@ -35,9 +35,9 @@ export default function Footer() {
     return (
         <footer className={styles.footer}>
             <div className={`${styles.topBox} ${styles.box}`}>
-                
+
                 {/* Brand Info Column */}
-                <div className={`${styles.info} ${styles.innerBox}`}>
+                <div className={styles.info}>
                     <div className={styles.logo}>
                         <svg
                             width="35"
@@ -76,18 +76,20 @@ export default function Footer() {
                 </div>
 
                 {/* OPTIMIZED: Mapping over the columns array instead of rewriting HTML elements */}
-                {footerLinks.map((column, colIdx) => (
-                    <div key={colIdx} className={`${styles.innerBox}`}>
-                        <h4>{column.title}</h4>
-                        <ul>
-                            {column.links.map((link, linkIdx) => (
-                                <li key={linkIdx}>
-                                    <a href={link.href}>{link.label}</a>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                ))}
+                <div className={styles.footerLinks}>
+                    {footerLinks.map((column, colIdx) => (
+                        <div key={colIdx} className={`${styles.footerItems}`}>
+                            <h4>{column.title}</h4>
+                            <ul>
+                                {column.links.map((link, linkIdx) => (
+                                    <li key={linkIdx}>
+                                        <a href={link.href}>{link.label}</a>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    ))}
+                </div>
             </div>
 
             {/* Copyright & Credits Row */}
